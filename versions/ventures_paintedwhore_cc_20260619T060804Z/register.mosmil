@@ -1,0 +1,35 @@
+0
+register
+1
+1
+1776174703
+22d41c3fa9f3ad9f0d0bd01c026b4c6f
+ai|mosmil|sovereign|learning
+
+; register.mosmil — paintedwhore.cc venture register
+; Generated 2026-04-14 09:51:43 by MASCOM Phase 19 expander
+
+FIELD.DECLARE venture::paintedwhore.cc
+FIELD.EIGENVALUE 92
+FIELD.SYNDROME paintedwhore.cc
+FIELD.EPOCH 2026.04.14
+FIELD.CLASS ai
+FIELD.TAGS [ai|mosmil|sovereign|learning]
+FIELD.STATUS seeded
+
+SUBSTRATE paintedwhore.cc
+  ELEMENT field_register
+  DOMAIN substrate.field
+  RANK 92
+END SUBSTRATE
+
+Q9.GROUND venture::paintedwhore.cc
+  BIND FIELD.EIGENVALUE -> Q9.ENERGY
+  BIND FIELD.SYNDROME -> Q9.LABEL
+  COLLAPSE EIGENSTATE
+END Q9.GROUND
+
+FORGE.CRYSTALLIZE venture::paintedwhore.cc
+  SEED register
+  AWAIT FORGE.EVOLVE
+END FORGE.CRYSTALLIZE
